@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rafa Islam Diba: Marketing Strategist & Brand Builder | Kuala Lumpur</title>
-  <meta name="description" content="Rafa Islam Diba is a marketing strategist, brand builder, and cybersecurity practitioner based in Kuala Lumpur. Co-Founder of TAEI Academy and Founder of TEDxAsia Pacific U." />
-  <meta name="keywords" content="Rafa Islam Diba, Rafaya Islam Diba, marketing strategist, brand strategy, cybersecurity, digital marketing, Kuala Lumpur, ASEAN, TEDx, TAEI Academy" />
+  <title>Rafa Islam Diba</title>
+  <meta name="description" content="Rafa Islam Diba works somewhere between brands, cybersecurity and human behaviour. This is the longer introduction." />
   <meta name="author" content="Rafa Islam Diba" />
-  <meta property="og:title" content="Rafa Islam Diba: Marketing Strategist & Brand Builder" />
-  <meta property="og:description" content="Marketer, strategist, and cybersecurity practitioner based in Kuala Lumpur. Building brands, institutions, and experiences across ASEAN." />
+  <link rel="canonical" href="https://rafaislamdiba.com/" />
+  <meta property="og:title" content="Rafa Islam Diba" />
+  <meta property="og:description" content="Brands, cybersecurity, and a few questions I can't leave alone." />
   <meta property="og:url" content="https://rafaislamdiba.com" />
   <meta property="og:type" content="website" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Rafa Islam Diba" />
-  <meta name="twitter:description" content="Marketing strategist, brand builder, and cybersecurity practitioner based in Kuala Lumpur." />
+  <meta property="og:image" content="https://rafaislamdiba.com/deathvalley.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
@@ -21,719 +20,265 @@
   <link rel="manifest" href="site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet">
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     :root {
-      --white: #ffffff;
-      --off-white: #fafaf8;
-      --black: #0d0d0d;
-      --black-2: #1a1a1a;
+      color-scheme: light;
+      --ink: #16121d;
+      --text: #46414f;
       --purple: #7c3aed;
-      --purple-light: #a78bfa;
-      --purple-muted: #ede9fe;
-      --gray: #6b7280;
-      --gray-light: #f3f4f6;
-      --border: #e5e7eb;
+      --deep: #24123f;
+      --line: #e4e0ea;
       --serif: 'Playfair Display', Georgia, serif;
-      --sans: 'Plus Jakarta Sans', sans-serif;
+      --sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+      --gutter: clamp(1.25rem, 5vw, 4.5rem);
     }
-
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
     html { scroll-behavior: smooth; }
-
-    body {
-      font-family: var(--sans);
-      background: var(--white);
-      color: var(--black);
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
-
-    a { text-decoration: none; color: inherit; }
-
-    /* NAV */
-    nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      padding: 1.25rem 3rem;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: rgba(255,255,255,0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid transparent;
-      transition: border-color 0.3s;
-    }
-
-    nav.scrolled { border-bottom-color: var(--border); }
-
-    .nav-logo {
-      font-family: var(--serif);
-      font-size: 1.1rem;
-      font-weight: 500;
-      color: var(--black);
-      letter-spacing: 0.01em;
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.75rem;
-      color: var(--gray);
-      font-weight: 300;
-    }
-
-    .nav-dot { color: var(--purple); font-size: 1rem; }
-
-    #kl-time {
-      font-variant-numeric: tabular-nums;
-      min-width: 80px;
-    }
-
-    /* HERO */
-    .hero {
-      min-height: 100vh;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      align-items: center;
-      padding: 7rem 3rem 4rem;
-      gap: 4rem;
-      position: relative;
-    }
-
-    .hero-left { max-width: 560px; }
-
-    .hero-greeting {
-      font-size: 0.75rem;
-      font-weight: 500;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--purple);
-      margin-bottom: 1.5rem;
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .hero-greeting::before {
-      content: '';
-      display: block;
-      width: 24px;
-      height: 1px;
-      background: var(--purple);
-    }
-
-    .hero-name {
-      font-family: var(--serif);
-      font-size: clamp(3rem, 5.5vw, 5.5rem);
-      font-weight: 400;
-      line-height: 1.05;
-      color: var(--black);
-      margin-bottom: 0.5rem;
-    }
-
-    .hero-name em {
-      font-style: italic;
-      color: var(--purple);
-    }
-
-    .hero-tagline {
-      font-size: 1.05rem;
-      font-weight: 300;
-      color: var(--gray);
-      line-height: 1.7;
-      margin-top: 1.75rem;
-      max-width: 420px;
-      border-left: 2px solid var(--purple-muted);
-      padding-left: 1.25rem;
-    }
-
-    .hero-links {
-      display: flex;
-      gap: 1.5rem;
-      margin-top: 2.5rem;
-    }
-
-    .hero-link {
-      font-size: 0.8rem;
-      font-weight: 500;
-      color: var(--black);
-      display: flex;
-      align-items: center;
-      gap: 0.4rem;
-      padding-bottom: 2px;
-      border-bottom: 1px solid var(--border);
-      transition: color 0.2s, border-color 0.2s;
-    }
-
-    .hero-link:hover { color: var(--purple); border-bottom-color: var(--purple); }
-
-    .hero-right {
-      position: relative;
-      height: 620px;
-    }
-
-    .hero-img-main {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 2px;
-      filter: grayscale(8%);
-    }
-
-    .hero-img-badge {
-      position: absolute;
-      bottom: 2rem;
-      left: -2rem;
-      background: var(--white);
-      border: 1px solid var(--border);
-      padding: 1rem 1.25rem;
-      border-radius: 2px;
-      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
-    }
-
-    .hero-img-badge p {
-      font-size: 0.7rem;
-      color: var(--gray);
-      margin-bottom: 0.2rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-    }
-
-    .hero-img-badge strong {
-      font-family: var(--serif);
-      font-size: 1rem;
-      font-weight: 400;
-      color: var(--black);
-    }
-
-    /* DIVIDER */
-    .section-divider {
-      width: 100%;
-      height: 1px;
-      background: var(--border);
-      margin: 0 3rem;
-      width: calc(100% - 6rem);
-    }
-
-    /* STORY SECTIONS — Daniel Autry style */
-    .story-section {
-      padding: 5rem 3rem;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .story-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 5rem;
-      align-items: center;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .story-grid.reverse { direction: rtl; }
-    .story-grid.reverse > * { direction: ltr; }
-
-    .story-text h2 {
-      font-family: var(--serif);
-      font-size: clamp(1.6rem, 2.5vw, 2.4rem);
-      font-weight: 400;
-      line-height: 1.2;
-      color: var(--black);
-      margin-bottom: 1.25rem;
-    }
-
-    .story-text h2 em {
-      font-style: italic;
-      color: var(--purple);
-    }
-
-    .story-text p {
-      font-size: 0.95rem;
-      font-weight: 300;
-      color: var(--gray);
-      line-height: 1.85;
-    }
-
-    .story-text p + p { margin-top: 1rem; }
-
-    .story-img {
-      width: 100%;
-      height: 420px;
-      object-fit: cover;
-      object-position: center;
-      border-radius: 2px;
-      filter: grayscale(5%);
-    }
-
-    .story-img.portrait {
-      height: 520px;
-      object-position: top center;
-    }
-
-    /* WHAT I DO — text only sections like Daniel */
-    .what-section {
-      padding: 5rem 3rem;
-      border-bottom: 1px solid var(--border);
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .what-header {
-      display: flex;
-      align-items: baseline;
-      gap: 1.5rem;
-      margin-bottom: 3.5rem;
-    }
-
-    .what-header h2 {
-      font-family: var(--serif);
-      font-size: clamp(1.8rem, 3vw, 2.8rem);
-      font-weight: 400;
-      color: var(--black);
-    }
-
-    .what-header span {
-      font-size: 0.75rem;
-      color: var(--purple);
-      font-weight: 500;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .what-items {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0;
-    }
-
-    .what-item {
-      padding: 2.5rem 0;
-      border-bottom: 1px solid var(--border);
-      display: grid;
-      grid-template-columns: 1fr 2fr;
-      gap: 2rem;
-      align-items: start;
-    }
-
-    .what-item:nth-child(odd) { padding-right: 3rem; border-right: 1px solid var(--border); }
-    .what-item:nth-child(even) { padding-left: 3rem; }
-    .what-item:last-child, .what-item:nth-last-child(2):nth-child(odd) { border-bottom: none; }
-
-    .what-item-label {
-      font-size: 0.7rem;
-      font-weight: 500;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--purple);
-      padding-top: 0.2rem;
-    }
-
-    .what-item h3 {
-      font-family: var(--serif);
-      font-size: 1.2rem;
-      font-weight: 400;
-      color: var(--black);
-      margin-bottom: 0.75rem;
-      line-height: 1.3;
-    }
-
-    .what-item p {
-      font-size: 0.85rem;
-      font-weight: 300;
-      color: var(--gray);
-      line-height: 1.8;
-    }
-
-    /* PERSONAL SECTION */
-    .personal-section {
-      padding: 5rem 3rem;
-      border-bottom: 1px solid var(--border);
-      background: var(--off-white);
-    }
-
-    .personal-inner {
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .personal-header {
-      font-family: var(--serif);
-      font-size: clamp(1.8rem, 3vw, 2.8rem);
-      font-weight: 400;
-      color: var(--black);
-      margin-bottom: 3rem;
-    }
-
-    .personal-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 0;
-    }
-
-    .personal-item {
-      padding: 2rem;
-      border-right: 1px solid var(--border);
-    }
-
-    .personal-item:last-child { border-right: none; }
-
-    .personal-item-icon {
-      font-family: var(--serif);
-      font-size: 1.5rem;
-      color: var(--purple-light);
-      margin-bottom: 1rem;
-      font-style: italic;
-    }
-
-    .personal-item h4 {
-      font-family: var(--serif);
-      font-size: 1.1rem;
-      font-weight: 400;
-      color: var(--black);
-      margin-bottom: 0.6rem;
-    }
-
-    .personal-item p {
-      font-size: 0.82rem;
-      font-weight: 300;
-      color: var(--gray);
-      line-height: 1.8;
-    }
-
-    /* CONTACT */
-    .contact-section {
-      padding: 6rem 3rem;
-      max-width: 1100px;
-      margin: 0 auto;
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 6rem;
-      align-items: start;
-    }
-
-    .contact-left h2 {
-      font-family: var(--serif);
-      font-size: clamp(2rem, 3.5vw, 3rem);
-      font-weight: 400;
-      color: var(--black);
-      margin-bottom: 1.25rem;
-      line-height: 1.1;
-    }
-
-    .contact-left h2 em { font-style: italic; color: var(--purple); }
-
-    .contact-left p {
-      font-size: 0.9rem;
-      font-weight: 300;
-      color: var(--gray);
-      line-height: 1.8;
-      margin-bottom: 2.5rem;
-    }
-
-    .contact-links { display: flex; flex-direction: column; gap: 0; }
-
-    .contact-link-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 1.25rem 0;
-      border-bottom: 1px solid var(--border);
-      transition: padding-left 0.25s;
-    }
-
-    .contact-link-item:hover { padding-left: 0.5rem; }
-
-    .contact-link-item:first-child { border-top: 1px solid var(--border); }
-
-    .contact-link-label {
-      font-size: 0.7rem;
-      font-weight: 500;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--purple);
-      min-width: 80px;
-    }
-
-    .contact-link-value {
-      font-family: var(--serif);
-      font-size: 1rem;
-      color: var(--black);
-      font-weight: 400;
-    }
-
-    .contact-arrow { color: var(--gray); font-size: 0.85rem; }
-
-    .contact-right {
-      padding-top: 0.5rem;
-    }
-
-    .contact-right blockquote {
-      font-family: var(--serif);
-      font-size: 1.5rem;
-      font-weight: 400;
-      font-style: italic;
-      color: var(--black);
-      line-height: 1.5;
-      border-left: 2px solid var(--purple);
-      padding-left: 1.75rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .contact-right cite {
-      font-size: 0.75rem;
-      color: var(--gray);
-      font-style: normal;
-      letter-spacing: 0.05em;
-      padding-left: 1.75rem;
-    }
-
-    /* FOOTER */
-    footer {
-      padding: 2rem 3rem;
-      border-top: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: var(--white);
-    }
-
-    .footer-logo {
-      font-family: var(--serif);
-      font-size: 0.95rem;
-      color: var(--gray);
-      font-weight: 400;
-    }
-
-    .footer-copy {
-      font-size: 0.7rem;
-      color: var(--gray);
-      letter-spacing: 0.05em;
-    }
-
-    /* REVEAL ANIMATIONS */
-    .reveal {
-      opacity: 1;
-      transform: translateY(0);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-
-    .reveal.hidden {
-      opacity: 0;
-      transform: translateY(20px);
-    }
-
-    /* MOBILE */
-    @media (max-width: 768px) {
-      nav { padding: 1rem 1.25rem; }
-      .hero { grid-template-columns: 1fr; padding: 6rem 1.25rem 3rem; gap: 2.5rem; min-height: auto; }
-      .hero-right { height: 360px; }
-      .hero-img-badge { left: 0.5rem; bottom: 0.5rem; }
-      .story-section { padding: 3.5rem 1.25rem; }
-      .story-grid, .story-grid.reverse { grid-template-columns: 1fr; direction: ltr; gap: 2rem; }
-      .story-img { height: 280px; }
-      .what-section { padding: 3.5rem 1.25rem; }
-      .what-items { grid-template-columns: 1fr; }
-      .what-item, .what-item:nth-child(odd), .what-item:nth-child(even) { padding: 1.75rem 0; border-right: none; border-bottom: 1px solid var(--border); }
-      .personal-section { padding: 3.5rem 1.25rem; }
-      .personal-grid { grid-template-columns: 1fr; }
-      .personal-item { border-right: none; border-bottom: 1px solid var(--border); }
-      .contact-section { grid-template-columns: 1fr; padding: 3.5rem 1.25rem; gap: 3rem; }
-      footer { flex-direction: column; gap: 0.75rem; padding: 1.5rem 1.25rem; text-align: center; }
-    }
+    body { font: 400 1.0625rem/1.75 var(--sans); color: var(--text); background: #fff; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+    a { color: inherit; text-decoration: none; }
+    img { display: block; width: 100%; object-fit: cover; }
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); line-height: 1.15; text-wrap: balance; }
+    h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); }
+    em { font-style: italic; color: var(--purple); }
+    p + p { margin-top: 1.15rem; }
+    :focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
+    .wrap { max-width: 1240px; margin: 0 auto; padding-inline: var(--gutter); }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
   </style>
 </head>
 <body>
 
+  <!-- NAV -->
+  <style>
+    nav { position: fixed; inset: 0 0 auto; z-index: 10; background: rgba(255,255,255,.93); backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color .3s; }
+    nav.scrolled { border-color: var(--line); }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; padding-block: 1.1rem; }
+    .logo { font: 500 1.1rem/1.4 var(--serif); color: var(--ink); }
+    .clock { font-size: .82rem; font-variant-numeric: tabular-nums; }
+  </style>
   <nav id="nav">
-    <span class="nav-logo">Rafa Islam Diba</span>
-    <div class="nav-right">
-      <span>Kuala Lumpur</span>
-      <span class="nav-dot">·</span>
-      <span id="kl-time">--:--:-- --</span>
+    <div class="wrap">
+      <a class="logo" href="#top">Rafa Islam Diba</a>
+      <span class="clock">Kuala Lumpur, <span id="kl-time">right now</span></span>
     </div>
   </nav>
 
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-left">
-      <p class="hero-greeting">Hello, I'm</p>
-      <h1 class="hero-name">Rafa<br><em>Islam Diba</em></h1>
-      <p class="hero-tagline">Marketer, strategist, and cybersecurity practitioner. I started freelancing during a pandemic, chose a degree because it sounded impressive, and somehow ended up building things I actually care about: brands, institutions, and experiences.</p>
-      <div class="hero-links">
-        <a href="https://www.linkedin.com/in/rafaislamdiba948/" target="_blank" class="hero-link">LinkedIn ↗</a>
-        <a href="mailto:contact@rafaislamdiba.com" class="hero-link">Say hello ↗</a>
+  <!-- HELLO -->
+  <style>
+    .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; min-height: 100svh; padding-block: 6.5rem 3.5rem; }
+    .hero .hi { font: italic 400 1.35rem/1.4 var(--serif); color: var(--purple); }
+    .hero h1 { font-size: clamp(3.4rem, 7.4vw, 6.4rem); line-height: 1; letter-spacing: -.015em; margin: .6rem 0 1.9rem; }
+    .hero .intro { max-width: 30rem; font-size: 1.15rem; }
+    .links { display: flex; gap: 1.75rem; margin-top: 2.2rem; }
+    .links a { color: var(--ink); font-weight: 500; padding: .55rem 0; border-bottom: 1px solid var(--ink); transition: color .2s, border-color .2s; }
+    .links a:hover { color: var(--purple); border-color: var(--purple); }
+    .hero img { height: min(78svh, 760px); object-position: 70% 80%; border-radius: 2px; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 0; min-height: 0; padding-block: 4.9rem 2.5rem; }
+      .hero > div { display: contents; }
+      .hero .hi { font-size: 1.15rem; }
+      .hero h1 { margin: .2rem 0 1.1rem; font-size: 3.1rem; }
+      .hero img { height: 100vw; }
+      .hero .intro, .hero .links { order: 1; }
+      .hero .intro { margin-top: 1.4rem; font-size: 1.0625rem; }
+      .links { margin-top: 1.1rem; }
+    }
+  </style>
+  <header class="wrap hero" id="top">
+    <div>
+      <p class="hi">Hello, I'm</p>
+      <h1>Rafa<br><em>Islam Diba</em></h1>
+      <p class="intro">I work somewhere between brands, cybersecurity and human behaviour. What started as a way to keep myself occupied during a pandemic turned into a career in marketing, a fascination with digital forensics and a research interest that needs a gentle introduction at dinner.</p>
+      <div class="links">
+        <a href="#start">Go on, then ↓</a>
+        <a href="#talk">Say hello</a>
       </div>
     </div>
-    <div class="hero-right">
-      <img src="santamonica.jpg" alt="Rafa at Santa Monica Pier" class="hero-img-main" />
-      <div class="hero-img-badge">
-        <p>Currently based in</p>
-        <strong>Kuala Lumpur, Malaysia</strong>
+    <img src="santamonica.jpg" alt="Rafa leaning on the railing at Santa Monica Pier, camera around her neck" width="1800" height="2400" />
+  </header>
+
+  <!-- MARKETING + CYBERSECURITY -->
+  <style>
+    .chapter { display: grid; grid-template-columns: 5fr 6fr; gap: 1.75rem clamp(2rem, 7vw, 7rem); padding-block: clamp(4rem, 9vw, 7.5rem); border-top: 1px solid var(--line); }
+    .chapter p { max-width: 36rem; }
+    .chapter .lead { font: 400 1.5rem/1.5 var(--serif); color: var(--ink); }
+    @media (max-width: 760px) { .chapter { grid-template-columns: 1fr; } .chapter .lead { font-size: 1.3rem; } }
+  </style>
+  <main>
+  <div class="wrap">
+    <section class="chapter" id="start">
+      <h2>I started with marketing, <em>accidentally.</em></h2>
+      <div>
+        <p class="lead">2020. COVID. Everything shut down, and I needed to do something with my time.</p>
+        <p>I started freelancing in digital marketing without really knowing what I was doing, and somewhere in the process of figuring it out, I realised I actually enjoyed it.</p>
+        <p>What hooked me was seeing it work for someone: real customers, a business actually growing. After enough projects, I noticed that the ones that struggled usually had a strategy problem first.</p>
+        <p>So I got more interested in what a brand is, who it's for and why anyone should care. Those questions are still harder than they sound.</p>
+      </div>
+    </section>
+
+    <section class="chapter">
+      <h2>Then there's the cybersecurity thing. <em>That's a longer story.</em></h2>
+      <div>
+        <p class="lead">I chose cybersecurity and digital forensics because, honestly, it sounded impressive.</p>
+        <p>I spent a good part of university not particularly loving it.</p>
+        <p>Then I started working inside an actual cybersecurity operations centre, and something clicked. I liked how precise it was, and the way it trains you to look for the one thing that doesn't fit.</p>
+        <p>The more I learned, the more I found myself thinking about the people involved. The decisions we make under pressure, the things we overlook and the small moments of trust that can have surprisingly large consequences. Somewhere in there it stopped being a degree I'd picked for the name and became something I genuinely wanted to understand.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- CURIOUS -->
+  <style>
+    .sky { position: relative; }
+    .sky img { height: max(100svh, 46rem); object-position: 50% 100%; }
+    .sky .wrap { position: absolute; inset: 0; padding-top: clamp(5.5rem, 13vh, 9rem); }
+    .sky h2 { max-width: 17em; font-size: clamp(2.1rem, 4.5vw, 4rem); color: #120a26; }
+    .sky em { color: inherit; }
+    .wonder { display: grid; grid-template-columns: 5fr 6fr; gap: 2rem clamp(2rem, 7vw, 7rem); padding-block: clamp(4rem, 9vw, 7.5rem); }
+    .wonder > p { font: italic 400 clamp(1.6rem, 2.6vw, 2.2rem)/1.35 var(--serif); color: var(--purple); }
+    .wonder div p { max-width: 36rem; }
+    .wonder .ask { font: 400 1.5rem/1.5 var(--serif); color: var(--ink); }
+    .others { padding-bottom: clamp(4rem, 9vw, 7.5rem); }
+    .others > p { margin-bottom: 1.25rem; }
+    details { border-top: 1px solid var(--line); }
+    details:last-child { border-bottom: 1px solid var(--line); }
+    summary { display: flex; justify-content: space-between; align-items: baseline; gap: 1.5rem; padding: 1.5rem 0; cursor: pointer; list-style: none; font: 400 clamp(1.35rem, 2.7vw, 2.1rem)/1.3 var(--serif); color: var(--ink); transition: color .2s; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: '+'; font: 400 1.6rem/1 var(--sans); color: var(--purple); transition: transform .25s; }
+    details[open] summary::after { transform: rotate(45deg); }
+    summary:hover, details[open] summary { color: var(--purple); }
+    details p { max-width: 40rem; padding-bottom: 1.9rem; }
+    @media (max-width: 760px) {
+      .sky img { height: 46rem; object-position: 16% 100%; }
+      .wonder { grid-template-columns: 1fr; }
+      .wonder .ask { font-size: 1.3rem; }
+    }
+  </style>
+  <section>
+    <div class="sky">
+      <img src="deathvalley.jpg" alt="Rafa seen from behind, looking out over Death Valley under a wide blue sky" width="1800" height="1350" loading="lazy" />
+      <div class="wrap"><h2>Lately, I've been thinking quite a lot about what happens to us online <em>after we die.</em></h2></div>
+    </div>
+    <div class="wrap">
+      <div class="wonder">
+        <p>Slightly morbid, I know.</p>
+        <div>
+          <p>But somewhere between studying digital forensics and researching cybersecurity, I became fascinated by how much of our lives exists behind passwords, in cloud storage and across accounts that might outlive us.</p>
+          <p class="ask">Who gets access to those things? Who decides what should be preserved, deleted or kept private? And how prepared are the systems we've built for something as inevitable as death?</p>
+          <p>I'm currently researching how digital platforms and existing laws deal with the accounts, identities and digital belongings we leave behind. I don't have tidy answers yet, which is most of the appeal.</p>
+        </div>
+      </div>
+      <div class="others">
+        <p>A few others I keep coming back to:</p>
+        <details>
+          <summary>Why do sensible people click the link?</summary>
+          <p>Scams get talked about as though only careless people fall for them. I'm more interested in the timing, the mood and the ordinary trust that make them work on the rest of us.</p>
+        </details>
+        <details>
+          <summary>What does a crime scene look like when it's a laptop?</summary>
+          <p>It's surprisingly easy to ruin the evidence while trying to help. I got curious enough about those first few minutes that I built a 3D forensic investigation simulator. You can make all the wrong decisions in it and still finish the investigation. You just might have a very difficult time explaining yourself afterwards.</p>
+        </details>
+        <details>
+          <summary>When do we start trusting a machine over ourselves?</summary>
+          <p>AI is very good at sounding sure. I'd like to know what that does to the way we make up our own minds.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- MARKETING STORY -->
-  <section class="story-section">
-    <div class="story-grid">
-      <div class="story-text reveal">
-        <h2>I started with marketing, <em>accidentally.</em></h2>
-        <p>2020. COVID. Everything shut down, and I needed to do something with my time. I started freelancing in digital marketing without really knowing what I was doing, and somewhere in the process of figuring it out, I realised I actually enjoyed it.</p>
-        <p>What hooked me was the outcome: seeing a client get real results, actual customers, measurable growth. Six years, 1,150 projects, and 550+ clients later, I've built a fairly strong conviction that most marketing fails not because of bad execution but because of bad strategy upstream.</p>
-        <p>That conviction is what eventually pushed me from doing marketing to building brands.</p>
-      </div>
-      <img src="tedx.jpg" alt="Rafa speaking on stage" class="story-img reveal" />
+  <!-- BUILDING -->
+  <style>
+    .build { display: grid; grid-template-columns: 1fr 1fr; background: var(--deep); }
+    .build figure { position: relative; overflow: hidden; min-height: 40rem; }
+    .build img { position: absolute; bottom: 0; height: 109%; object-position: 52% 100%; }
+    .build div { padding: clamp(3.5rem, 8vw, 7rem) var(--gutter); align-self: center; max-width: 42rem; }
+    .build h2 { color: #fff; margin-bottom: 1.6rem; }
+    .build em { color: #c4a7ff; }
+    .build p { color: #ddd3ec; }
+    @media (max-width: 760px) { .build { grid-template-columns: 1fr; } .build figure { min-height: 0; height: 100vw; } }
+  </style>
+  <section class="build">
+    <figure><img src="tedx.jpg" alt="Rafa on stage at TEDxAsia Pacific U, wearing a headset microphone" width="1800" height="1350" loading="lazy" /></figure>
+    <div>
+      <h2>I also like building things <em>people show up to.</em></h2>
+      <p>I founded TEDxAsia Pacific U, an independently organised TED event at my university. I almost didn't do it a second time.</p>
+      <p>Then the event day happened, and I stood in a room full of genuinely curious people and understood why you keep going.</p>
+      <p>These days a lot of that energy goes into ASIGWISE, a community for women in security, where I help decide where we're headed and then convince other people to come along.</p>
+      <p>Brands, events, communities. I seem to like the point where an idea stops living in someone's notes and has people standing in it.</p>
     </div>
   </section>
 
-  <!-- CYBER STORY -->
-  <section class="story-section" style="background: var(--off-white);">
-    <div class="story-grid reverse">
-      <div class="story-text reveal">
-        <h2>Then there's the cybersecurity thing. <em>That's a longer story.</em></h2>
-        <p>I chose Computer Science specialising in Cybersecurity (Digital Forensics) because, honestly, it sounded impressive. I spent most of my university not particularly loving it.</p>
-        <p>Then I started working inside an actual cybersecurity operations centre, and something clicked. The analytical rigour of it, the precision required, the way it trains you to look for what doesn't fit, I found myself genuinely interested for the first time.</p>
-        <p>What I realised is that the skills transfer. A security analyst and a brand strategist are solving the same fundamental problem, finding the signal in a lot of noise. I'd like to spend the next few years figuring out what it looks like to do both properly.</p>
-      </div>
-      <img src="deathvalley.jpg" alt="Rafa overlooking Death Valley" class="story-img reveal" />
-    </div>
+  <!-- OUTSIDE -->
+  <style>
+    .outside { padding-block: clamp(4.5rem, 9vw, 8rem); }
+    .outside h2 { margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+    .outside article { display: grid; grid-template-columns: 5fr 6fr; gap: .75rem clamp(2rem, 7vw, 7rem); padding-block: 2rem; border-top: 1px solid var(--line); }
+    .outside h3 { font-style: italic; font-size: clamp(1.4rem, 2.2vw, 1.8rem); }
+    .outside article p { max-width: 36rem; }
+    @media (max-width: 760px) { .outside article { grid-template-columns: 1fr; } }
+  </style>
+  <section class="wrap outside">
+    <h2>Outside of all that,</h2>
+    <article>
+      <h3>I travel whenever I can.</h3>
+      <p>I've been across Asia, the Middle East and the US, and I'm nowhere near done. One of my bigger life goals is to see as much of the world as possible. There's something about being somewhere entirely new that quietly shifts how you see everything else.</p>
+    </article>
+    <article>
+      <h3>I read a lot.</h3>
+      <p>Mostly romance and science fiction, which sounds contradictory until you've read enough of both. I'm drawn to stories that sit between uncertainty and nostalgia. The ones that feel like life, a little unresolved and a little beautiful.</p>
+    </article>
+    <article>
+      <h3>My music taste changes constantly.</h3>
+      <p>One week it's something cinematic, the next it's completely different. I've stopped trying to categorise it. It depends on the mood, the weather, the city.</p>
+    </article>
   </section>
+  </main>
 
-  <!-- WHAT I'M BUILDING -->
-  <section class="story-section">
-    <div class="what-section" style="padding: 0; border-bottom: none;">
-      <div class="what-header reveal">
-        <h2>What I'm building right now</h2>
-        <span>2025 – Present</span>
-      </div>
-      <div class="what-items">
-        <div class="what-item reveal">
-          <span class="what-item-label">Strategy</span>
-          <div>
-            <h3>Freelance Brand & Marketing Consultancy</h3>
-            <p>I consult independently on brand strategy, content architecture, and marketing for businesses and advisory firms across industries. The work ranges from positioning and brand foundations to building the systems that make communication actually land, with the right audience, in the right way.</p>
-          </div>
-        </div>
-        <div class="what-item reveal">
-          <span class="what-item-label">Education</span>
-          <div>
-            <h3>TAEI Academy</h3>
-            <p>Co-Founder & Director of TAEI Academy: The Advancement of Empathy and Integrity, an institution working on the gap between who people believe they are and how they actually operate. Building programs for adult professionals, youth, and marginalised communities, starting with adults.</p>
-          </div>
-        </div>
-        <div class="what-item reveal">
-          <span class="what-item-label">Events</span>
-          <div>
-            <h3>TEDxAsia Pacific U</h3>
-            <p>Founded and organised a licensed TED event for the Asia Pacific University community. I almost didn't do it a second time. Then the event day happened, and I stood in a room full of genuinely curious people and understood why you keep going. August 1, 2026. Kuala Lumpur.</p>
-          </div>
-        </div>
-        <div class="what-item reveal">
-          <span class="what-item-label">Leadership</span>
-          <div>
-            <h3>G100 Values & Volunteerism</h3>
-            <p>Malaysia Country Chair, leading national community and leadership initiatives as part of G100's global network. Building toward 100 committed volunteer members across the country.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PERSONAL -->
-  <section class="personal-section">
-    <div class="personal-inner">
-      <h2 class="personal-header reveal">Outside of all that,</h2>
-      <div class="personal-grid">
-        <div class="personal-item reveal">
-          <div class="personal-item-icon">✈</div>
-          <h4>I travel whenever I can</h4>
-          <p>I've been across Asia, the Middle East, and the US, and I'm nowhere near done. One of my bigger life goals is to see as much of the world as possible. There's something about being somewhere entirely new that quietly shifts how you see everything else.</p>
-        </div>
-        <div class="personal-item reveal">
-          <div class="personal-item-icon">♡</div>
-          <h4>I read a lot</h4>
-          <p>Mostly romance and science fiction, which sounds contradictory but isn't. I'm drawn to things that sit in the space between uncertainty and nostalgia, stories that feel like life, a little unresolved and a little beautiful.</p>
-        </div>
-        <div class="personal-item reveal">
-          <div class="personal-item-icon">♪</div>
-          <h4>My music taste changes constantly</h4>
-          <p>I don't have a specific genre. One week it's something cinematic, the next it's completely different. I've stopped trying to categorise it. It is what it is depending on the mood, the weather, the city.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section style="border-top: 1px solid var(--border);">
-    <div class="contact-section">
-      <div class="contact-left reveal">
+  <!-- TALK -->
+  <style>
+    .talk { background: var(--purple); color: #fff; }
+    .talk .wrap { display: grid; grid-template-columns: 6fr 5fr; gap: 3.5rem clamp(2rem, 7vw, 7rem); padding-block: clamp(4.5rem, 9vw, 8rem) 2rem; }
+    .talk h2 { color: #fff; font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.03; margin-bottom: 1.75rem; }
+    .talk em { color: inherit; }
+    .talk p { max-width: 34rem; }
+    .ways { margin-top: 2.25rem; }
+    .ways a { display: block; width: fit-content; max-width: 100%; overflow-wrap: anywhere; padding: .5rem 0; font: 400 clamp(1.2rem, 2.2vw, 1.6rem)/1.4 var(--serif); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
+    .ways a:hover { text-decoration-thickness: 2px; }
+    .talk :focus-visible { outline-color: #fff; }
+    blockquote { align-self: end; font: italic 400 1.5rem/1.5 var(--serif); }
+    cite { display: block; margin-top: 1rem; font: 400 .9rem/1.6 var(--sans); }
+    footer { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; margin-top: 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.4); font-size: .85rem; }
+    @media (max-width: 760px) { .talk .wrap { grid-template-columns: 1fr; } }
+  </style>
+  <section class="talk" id="talk">
+    <div class="wrap">
+      <div>
         <h2>Let's talk,<br><em>shall we?</em></h2>
-        <p>I'm based in Kuala Lumpur and work across the globe. If you're thinking about a collaboration, a conversation, or just want to connect, reach out.</p>
-        <div class="contact-links">
-          <a href="https://linkedin.com/in/rafayaislamdiba" target="_blank" class="contact-link-item">
-            <span class="contact-link-label">LinkedIn</span>
-            <span class="contact-link-value">Rafa Islam Diba</span>
-            <span class="contact-arrow">↗</span>
-          </a>
-          <a href="/cdn-cgi/l/email-protection#8ce4e9e0e0e3ccfeedeaede5ffe0ede1e8e5eeeda2efe3e1" class="contact-link-item">
-            <span class="contact-link-label">Email</span>
-            <span class="contact-link-value">contact@rafaislamdiba.com</span>
-            <span class="contact-arrow">↗</span>
-          </a>
+        <p>If something here made you curious, tell me which part. I'm happy to talk about a brand you can't quite figure out, a research question, an idea that needs people, or a book you think I should have read by now.</p>
+        <p>For the more official version of me, there's LinkedIn.</p>
+        <div class="ways">
+          <a href="mailto:contact@rafaislamdiba.com">contact@rafaislamdiba.com</a>
+          <a href="https://www.linkedin.com/in/rafaislamdiba948/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
       </div>
-      <div class="contact-right reveal">
-        <blockquote>"The world is too deliberate, too detailed, too quietly extraordinary to feel accidental."</blockquote>
-        <cite>— Rafa, somewhere between Kuala Lumpur and wherever she's headed next</cite>
-      </div>
+      <blockquote>"The world is too deliberate, too detailed, too quietly extraordinary to feel accidental."
+        <cite>Rafa, somewhere between Kuala Lumpur and wherever she's headed next</cite>
+      </blockquote>
+      <footer><span>© <span id="year">2026</span> Rafa Islam Diba</span><span>Hand-crafted and coded.</span></footer>
     </div>
   </section>
-
-  <footer>
-    <span class="footer-logo">Rafa Islam Diba</span>
-    <span class="footer-copy">© 2026 rafaislamdiba.com · Hand-crafted and coded.</span>
-  </footer>
 
   <script>
-    // KL live clock
-    function updateClock() {
-      const now = new Date();
-      const kl = new Intl.DateTimeFormat('en-MY', {
-        timeZone: 'Asia/Kuala_Lumpur',
-        hour: '2-digit', minute: '2-digit', second: '2-digit',
-        hour12: true
-      }).format(now);
-      const el = document.getElementById('kl-time');
-      if (el) el.textContent = kl + ' MYT';
-    }
-    updateClock();
-    setInterval(updateClock, 1000);
-
-    // Nav scroll
-    window.addEventListener('scroll', () => {
-      document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 40);
-    }, { passive: true });
-
-    // Reveal on scroll — progressive enhancement
-    try {
-      const reveals = document.querySelectorAll('.reveal');
-      reveals.forEach(el => el.classList.add('hidden'));
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.remove('hidden');
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.08 });
-      reveals.forEach(el => observer.observe(el));
-    } catch(e) {
-      document.querySelectorAll('.reveal').forEach(el => el.classList.remove('hidden'));
+    {
+      const clock = document.getElementById('kl-time');
+      const format = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kuala_Lumpur', hour: 'numeric', minute: '2-digit', hour12: true });
+      const tick = () => { clock.textContent = format.format(new Date()); };
+      tick();
+      setInterval(tick, 10000);
+      document.getElementById('year').textContent = new Date().getFullYear();
+      const nav = document.getElementById('nav');
+      addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 40), { passive: true });
     }
   </script>
 </body>
