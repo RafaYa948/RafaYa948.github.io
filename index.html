@@ -2,219 +2,79 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rafa Islam Diba</title>
-  <meta name="description" content="Rafa Islam Diba works somewhere between brands, cybersecurity and human behaviour. This is the longer introduction." />
+  <title>Rafa Islam Diba | Cybersecurity, Research and Brand Strategy</title>
+  <meta name="description" content="Rafa Islam Diba works between brands, cybersecurity and human behaviour in Kuala Lumpur, and researches what happens to our digital lives after we die." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="author" content="Rafa Islam Diba" />
   <link rel="canonical" href="https://rafaislamdiba.com/" />
   <meta property="og:title" content="Rafa Islam Diba" />
   <meta property="og:description" content="Brands, cybersecurity, and a few questions I can't leave alone." />
-  <meta property="og:url" content="https://rafaislamdiba.com" />
+  <meta property="og:url" content="https://rafaislamdiba.com/" />
+  <meta property="og:site_name" content="Rafa Islam Diba" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://rafaislamdiba.com/deathvalley.jpg" />
+  <meta property="og:image" content="https://rafaislamdiba.com/images/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Rafa seen from behind, looking out over Death Valley" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" type="image/x-icon" href="https://rafaislamdiba.com/favicon.ico" />
-  <link rel="icon" type="image/png" sizes="32x32" href="https://rafaislamdiba.com/favicon-32x32.png" />
-  <link rel="icon" type="image/png" sizes="16x16" href="https://rafaislamdiba.com/favicon-16x16.png" />
-  <link rel="apple-touch-icon" href="https://rafaislamdiba.com/apple-touch-icon.png" />
-  <script>
-    if (location.hostname === 'rafaislamdiba.com') {
-      const manifest = document.createElement('link');
-      manifest.rel = 'manifest';
-      manifest.href = 'site.webmanifest';
-      document.head.append(manifest);
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="preload" href="/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/script.js" defer></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://rafaislamdiba.com/#website",
+      "url": "https://rafaislamdiba.com/",
+      "name": "Rafa Islam Diba",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://rafaislamdiba.com/#page",
+      "url": "https://rafaislamdiba.com/",
+      "name": "Rafa Islam Diba | Cybersecurity, Research and Brand Strategy",
+      "dateModified": "2026-12-31T19:00:00+08:00",
+      "isPartOf": {
+        "@id": "https://rafaislamdiba.com/#website"
+      },
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://rafaislamdiba.com/#rafa",
+        "name": "Rafa Islam Diba",
+        "url": "https://rafaislamdiba.com/",
+        "image": "https://rafaislamdiba.com/santamonica.jpg",
+        "description": "Rafa Islam Diba works between brands, cybersecurity and human behaviour in Kuala Lumpur, and researches what happens to our digital lives after we die.",
+        "homeLocation": {
+          "@type": "City",
+          "name": "Kuala Lumpur"
+        },
+        "knowsAbout": [
+          "Cybersecurity",
+          "Digital forensics",
+          "Digital inheritance",
+          "Human behaviour in cybersecurity",
+          "Brand strategy"
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/rafaislamdiba948/"
+        ]
+      }
     }
+  ]
+}
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #16121d;
-      --text: #46414f;
-      --purple: #7c3aed;
-      --deep: #24123f;
-      --line: #e4e0ea;
-      --serif: 'Playfair Display', Georgia, serif;
-      --sans: 'Plus Jakarta Sans', system-ui, sans-serif;
-      --section: clamp(3rem, 5.2vw, 5rem);
-      --gap: clamp(2.5rem, 5vw, 5rem);
-      --gutter: clamp(1.25rem, 5vw, 4.5rem);
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; min-width: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
-    body { font: 400 1.0625rem/1.75 var(--sans); color: var(--text); background: #fff; -webkit-font-smoothing: antialiased; overflow-x: clip; }
-    a { color: inherit; text-decoration: none; }
-    img { display: block; width: 100%; object-fit: cover; }
-    h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--ink); line-height: 1.15; text-wrap: balance; }
-    h2 { font-size: clamp(2rem, 3.6vw, 3.1rem); }
-    em { font-style: italic; color: var(--purple); }
-    p + p { margin-top: 1.15rem; }
-    :focus-visible { outline: 2px solid var(--purple); outline-offset: 4px; }
-    .wrap { max-width: 1240px; margin: 0 auto; padding-inline: var(--gutter); }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
-
-    /* Navigation and introduction */
-    nav { position: fixed; inset: 0 0 auto; z-index: 10; background: rgba(255,255,255,.93); backdrop-filter: blur(12px); border-bottom: 1px solid transparent; transition: border-color .3s; }
-    nav.scrolled { border-color: var(--line); }
-    nav .wrap { display: flex; justify-content: space-between; align-items: center; padding-block: 1.1rem; }
-    .logo { font: 500 1.1rem/1.4 var(--serif); color: var(--ink); }
-    .clock { font-size: .82rem; font-variant-numeric: tabular-nums; }
-    .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; min-height: min(100svh, 58rem); padding-block: 6.5rem 3.5rem; }
-    .hero .hi { font: italic 400 1.35rem/1.4 var(--serif); color: var(--purple); }
-    .hero h1 { font-size: clamp(3.4rem, 7.4vw, 6.4rem); line-height: 1; letter-spacing: -.015em; margin: .6rem 0 1.9rem; }
-    .hero .intro { max-width: 30rem; font-size: 1.15rem; }
-    .links { display: flex; gap: 1.75rem; margin-top: 2.2rem; }
-    .links a { color: var(--ink); font-weight: 500; padding: .55rem 0; border-bottom: 1px solid var(--ink); transition: color .2s, border-color .2s; }
-    .links a:hover { color: var(--purple); border-color: var(--purple); }
-    .hero img { height: clamp(29rem, 78svh, 760px); object-position: 70% 80%; border-radius: 2px; }
-    @media (max-width: 760px) {
-      .hero { grid-template-columns: 1fr; gap: 0; min-height: 0; padding-block: 4.9rem 2.5rem; }
-      .hero > div { display: contents; }
-      .hero .hi { font-size: 1.15rem; }
-      .hero h1 { margin: .2rem 0 1.1rem; font-size: 3.1rem; }
-      .hero img { height: min(100vw, 34rem); }
-      .hero .intro, .hero .links { order: 1; }
-      .hero .intro { margin-top: 1.4rem; font-size: 1.0625rem; }
-      .links { margin-top: 1.1rem; }
-    }
-
-    /* Stories use a balanced lead column, with an alternate layout for photography. */
-    .chapter, .wonder {
-      display: grid;
-      grid-template-columns: .88fr 1.12fr;
-      gap: 1.25rem var(--gap);
-      padding-block: var(--section);
-      align-items: start;
-    }
-    .chapter { border-top: 1px solid var(--line); }
-    .chapter p, .wonder p { max-width: 37rem; }
-    .chapter .lead {
-      margin-top: 1.5rem;
-      max-width: 26rem;
-      font: 400 clamp(1.1rem, 1.5vw, 1.3rem)/1.54 var(--serif);
-      color: var(--ink);
-    }
-    .story-photo { display: none; }
-    .with-photo .story-photo { display: block; grid-area: photo; align-self: center; }
-    .with-photo .opening { grid-area: opening; align-self: end; }
-    .with-photo .story { grid-area: story; }
-    .with-photo .lead { max-width: 34rem; margin-top: 1.1rem; }
-    .with-photo { grid-template-columns: 1.1fr .9fr; grid-template-areas: "opening photo" "story photo"; }
-    .marketing.with-photo { grid-template-columns: .9fr 1.1fr; grid-template-areas: "photo opening" "photo story"; }
-    .story-photo img { height: auto; max-height: 41rem; aspect-ratio: 4/5; object-position: 50% 42%; border-radius: 2px; }
-    .wide-photo .story-photo img { aspect-ratio: auto; max-height: none; }
-    .wide-photo { grid-template-columns: 1fr 1fr; grid-template-areas: "opening photo" "story story"; }
-    .wide-photo .opening, .wide-photo .story-photo { align-self: center; }
-    .marketing.wide-photo { grid-template-areas: "photo opening" "story story"; }
-    @media (min-width: 1001px) {
-      .wide-photo { row-gap: 2rem; }
-      .wide-photo .story { columns: 2; column-gap: var(--gap); }
-      .wide-photo .story p { break-inside: avoid; }
-      .wide-photo .story p:last-child { break-before: column; margin-top: 0; }
-    }
-    .snapshots { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1rem; margin-block: 1.5rem 2rem; }
-    .snapshots img { height: clamp(11rem, 29vw, 24rem); }
-
-    /* The question sits over the sky, clear of the figure at the railing. */
-    .sky { position: relative; isolation: isolate; display: grid; background: #d7e9fd; }
-    .sky img { position: absolute; inset: 0; height: 100%; z-index: -1; object-position: 50% 100%; }
-    .sky .wrap { width: 100%; min-height: max(54vw, min(100svh, 64rem), 46rem); padding-block: clamp(5.5rem, 13vh, 9rem) 15rem; }
-    .sky h2 { max-width: 17em; font-size: clamp(2.1rem, 4.5vw, 4rem); color: #120a26; }
-    .sky em { color: inherit; }
-    .wonder { padding-bottom: clamp(2.2rem, 3vw, 3rem); }
-    .wonder .aside { font: italic 400 clamp(1.6rem, 2.6vw, 2.2rem)/1.35 var(--serif); color: var(--purple); }
-    .wonder .aside + p { max-width: 26rem; }
-    .wonder .ask { font: 400 1.5rem/1.5 var(--serif); color: var(--ink); }
-
-    .others { padding-bottom: var(--section); }
-    .others > p { margin-bottom: 1.25rem; }
-    details { border-top: 1px solid var(--line); }
-    details:last-child { border-bottom: 1px solid var(--line); }
-    summary { display: grid; grid-template-columns: minmax(0, 1fr) 1.5rem; align-items: baseline; gap: 1.5rem; padding: 1.5rem 0; cursor: pointer; list-style: none; font: 400 clamp(1.35rem, 2.7vw, 2.1rem)/1.3 var(--serif); color: var(--ink); transition: color .2s; }
-    summary::-webkit-details-marker { display: none; }
-    summary::after { text-align: center; content: '+'; font: 400 1.6rem/1 var(--sans); color: var(--purple); transition: transform .25s; }
-    details[open] summary::after { transform: rotate(45deg); }
-    summary:hover, details[open] summary { color: var(--purple); }
-    details p { max-width: 40rem; padding-bottom: 1.9rem; }
-
-    /* TEDx and everyday interests */
-    .build { display: grid; grid-template-columns: 1fr 1fr; background: var(--deep); }
-    .build figure { position: relative; overflow: hidden; min-height: 40rem; }
-    .build img { position: absolute; bottom: 0; height: 109%; object-position: 52% 100%; }
-    .build div { padding: clamp(3rem, 6vw, 5.5rem) var(--gutter); align-self: center; max-width: 42rem; }
-    .build h2 { color: #fff; margin-bottom: 1.6rem; }
-    .build em { color: #c4a7ff; }
-    .build p { color: #ddd3ec; }
-    @media (max-width: 760px) { .build { grid-template-columns: 1fr; } .build figure { min-height: 0; height: min(98vw, 33rem); } }
-    .outside { padding-block: var(--section); }
-    .outside h2 { margin-bottom: 1.5rem; }
-    .outside article { display: grid; grid-template-columns: 0.74fr 1.26fr; gap: .75rem var(--gap); padding-block: 1.4rem; border-top: 1px solid var(--line); }
-    .outside h3 { font-style: italic; font-size: clamp(1.4rem, 2.2vw, 1.8rem); }
-    .outside article p { max-width: 39rem; }
-    @media (max-width: 760px) { .outside article { grid-template-columns: 1fr; } }
-
-    /* Contact */
-    .talk { background: var(--purple); color: #fff; }
-    .talk .wrap { display: grid; grid-template-columns: 6fr 5fr; gap: 2rem clamp(2rem, 7vw, 7rem); padding-block: clamp(3.5rem, 6vw, 5.5rem) 2rem; }
-    .talk h2 { color: #fff; font-size: clamp(2.8rem, 6vw, 5rem); line-height: 1.03; margin-bottom: 1.75rem; }
-    .talk em { color: inherit; }
-    .talk p { max-width: 34rem; }
-    .ways { margin-top: 2.25rem; }
-    .ways a { display: block; width: fit-content; max-width: 100%; overflow-wrap: anywhere; padding: .5rem 0; font: 400 clamp(1.2rem, 2.2vw, 1.6rem)/1.4 var(--serif); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .3em; }
-    .ways a:hover { text-decoration-thickness: 2px; }
-    .talk :focus-visible { outline-color: #fff; }
-    blockquote { align-self: center; font: italic 400 1.5rem/1.5 var(--serif); }
-    cite { display: block; margin-top: 1rem; font: 400 .9rem/1.6 var(--sans); }
-    footer { grid-column: 1 / -1; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem 2rem; margin-top: 1rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,.4); font-size: .85rem; }
-    @media (max-width: 760px) { .talk .wrap { grid-template-columns: 1fr; } }
-
-    /* Portrait tablets and short laptop screens */
-    @media (min-width: 761px) and (max-width: 1000px) {
-      .hero { min-height: auto; padding-block: 7rem 4rem; }
-      .hero img { height: clamp(29rem, 65vw, 38rem); }
-      .sky .wrap { min-height: clamp(36rem, 85svh, 49rem); }
-      .sky img { object-position: 22% 100%; }
-      .build div { padding: 3rem 1.65rem; }
-      .chapter { gap: 1.2rem 2rem; }
-      .with-photo, .marketing.with-photo { grid-template-columns: 1fr 1fr; grid-template-areas: "opening photo" "story story"; }
-      .marketing.with-photo { grid-template-areas: "photo opening" "story story"; }
-      .with-photo .opening { align-self: center; }
-      .with-photo .story-photo { align-self: center; }
-      .story-photo img { max-height: 24rem; }
-    }
-    @media (max-width: 760px) {
-      :root { --section: 2.5rem; }
-      .chapter, .chapter.with-photo, .wonder { grid-template-columns: 1fr; gap: 1rem; }
-      .chapter.with-photo { grid-template-areas: "opening" "photo" "story"; }
-      .chapter .lead { font-size: 1.28rem; margin-top: 1rem; }
-      .chapter p + p, .wonder p + p { margin-top: .85rem; }
-      .story-photo img { max-height: min(108vw, 32rem); aspect-ratio: auto; }
-      .sky img { object-position: 16% 100%; }
-      .sky .wrap { min-height: clamp(34rem, 80svh, 44rem); padding-block: 5rem 16rem; }
-      .wonder { padding-bottom: 2rem; }
-      .wonder .aside + p { max-width: 37rem; }
-      .wonder .ask { font-size: 1.3rem; }
-      .outside article { padding-block: 1.25rem; }
-      .outside h2 { margin-bottom: 1rem; }
-      .build div { padding-block: 2.75rem; }
-      .talk .wrap { padding-top: 3rem; }
-      .talk .ways { margin-top: 1.5rem; }
-      .snapshots { gap: .5rem; }
-    }
-    @media (max-width: 360px) {
-      .clock { font-size: .73rem; }
-      .logo { font-size: .98rem; }
-      .hero h1 { font-size: 2.85rem; }
-      .sky h2 { font-size: 1.86rem; }
-    }
-    @media (min-width: 761px) and (max-height: 690px) {
-      .hero { padding-block: 5rem 2.5rem; }
-      .hero h1 { font-size: clamp(3.5rem, 6.5vw, 5rem); margin-bottom: 1rem; }
-      .links { margin-top: 1.4rem; }
-    }
-  </style>
 </head>
 <body>
 
@@ -237,7 +97,7 @@
         <a href="#talk">Say hello</a>
       </div>
     </div>
-    <img fetchpriority="high" src="https://rafaislamdiba.com/santamonica.jpg" alt="Rafa leaning on the railing at Santa Monica Pier, camera around her neck" width="1800" height="2400" />
+    <img fetchpriority="high" src="/santamonica.jpg" srcset="/images/santamonica-800.webp 800w, /images/santamonica-1200.webp 1200w, /images/santamonica-1800.webp 1800w" sizes="(max-width: 760px) 100vw, 48vw" alt="Rafa leaning on the railing at Santa Monica Pier, camera around her neck" width="1800" height="2400" />
   </header>
 
   <!-- MARKETING + CYBERSECURITY -->
@@ -260,14 +120,14 @@
       </div>
     </section>
 
-    <section class="chapter university" id="cybersecurity" aria-labelledby="university-heading">
+    <section class="chapter university with-photo wide-photo" id="cybersecurity" aria-labelledby="university-heading">
       <div class="opening">
         <h2 id="university-heading">Then there's the cybersecurity thing. <em>That's a longer story.</em></h2>
         <p class="lead">I chose cybersecurity and digital forensics because, honestly, it sounded impressive.</p>
       </div>
       <!-- Place uni.JPG beside index.html. If unavailable, the text fills both columns. -->
       <figure class="story-photo">
-        <img src="uni.JPG" alt="Rafa at university" decoding="async" />
+        <img src="/uni.JPG" srcset="/images/uni-800.webp 800w, /images/uni-1200.webp 1200w, /images/uni-1800.webp 1800w" sizes="(max-width: 760px) 100vw, 50vw" alt="Rafa at university" width="1800" height="1200" loading="lazy" decoding="async" />
       </figure>
       <div class="story">
         <p>I spent a good part of university not particularly loving it.</p>
@@ -277,24 +137,10 @@
     </section>
   </div>
 
-  <script>
-    // Keep a complete text layout while optional photography is unavailable.
-    for (const image of document.querySelectorAll('.story-photo img')) {
-      const section = image.closest('.chapter');
-      const show = () => {
-        if (!image.naturalWidth) return;
-        section.classList.toggle('wide-photo', image.naturalWidth > image.naturalHeight);
-        section.classList.add('with-photo');
-      };
-      if (image.complete) show();
-      else image.addEventListener('load', show, {once:true});
-    }
-  </script>
-
   <!-- CURIOUS -->
   <section>
     <div class="sky">
-      <img src="https://rafaislamdiba.com/deathvalley.jpg" alt="Rafa seen from behind, looking out over Death Valley under a wide blue sky" width="1800" height="1350" loading="lazy" />
+      <img src="/deathvalley.jpg" srcset="/images/deathvalley-800.webp 800w, /images/deathvalley-1200.webp 1200w, /images/deathvalley-1800.webp 1800w" sizes="(max-width: 1000px) 60rem, 100vw" alt="Rafa seen from behind, looking out over Death Valley under a wide blue sky" width="1800" height="1350" loading="lazy" />
       <div class="wrap"><h2>Lately, I've been thinking quite a lot about what happens to us online <em>after we die.</em></h2></div>
     </div>
     <div class="wrap">
@@ -328,7 +174,7 @@
 
   <!-- BUILDING -->
   <section class="build">
-    <figure><img src="https://rafaislamdiba.com/tedx.jpg" alt="Rafa on stage at TEDxAsia Pacific U, wearing a headset microphone" width="1800" height="1350" loading="lazy" /></figure>
+    <figure><img src="/tedx.jpg" srcset="/images/tedx-800.webp 800w, /images/tedx-1200.webp 1200w, /images/tedx-1800.webp 1800w" sizes="(max-width: 760px) 145vw, max(50vw, 60rem)" alt="Rafa on stage at TEDxAsia Pacific U, wearing a headset microphone" width="1800" height="1350" loading="lazy" /></figure>
     <div>
       <h2>I also like building things <em>people show up to.</em></h2>
       <p>I founded TEDxAsia Pacific U, an independently organised TED event at my university. I almost didn't do it a second time.</p>
@@ -381,19 +227,5 @@
     </div>
   </section>
 
-  <script>
-    {
-      const clock = document.getElementById('kl-time');
-      const format = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kuala_Lumpur', hour: 'numeric', minute: '2-digit', hour12: true });
-      const tick = () => { clock.textContent = format.format(new Date()); };
-      const nav = document.getElementById('nav');
-      const updateNav = () => nav.classList.toggle('scrolled', window.scrollY > 40);
-      tick();
-      setInterval(tick, 10000);
-      document.getElementById('year').textContent = new Date().getFullYear();
-      updateNav();
-      addEventListener('scroll', updateNav, { passive: true });
-    }
-  </script>
 </body>
 </html>
